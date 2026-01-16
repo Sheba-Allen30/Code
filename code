@@ -1,0 +1,142 @@
+Help / Support Page
+function Help() {
+  return (
+    <div className="page-section">
+      <div className="section-card">
+        <h2>Help & Support</h2>
+        <p>If you are facing any issues, we are here to help you.</p>
+
+        <ul>
+          <li>Account related problems</li>
+          <li>Cycle tracking issues</li>
+          <li>Login & security concerns</li>
+        </ul>
+
+        <p>Please contact support for further assistance.</p>
+      </div>
+    </div>
+  );
+}
+
+export default Help;
+
+Contact Us Page
+function Contact() {
+  return (
+    <div className="page-section">
+      <div className="section-card">
+        <h2>Contact Us</h2>
+        <p>Reach out to us using the form below.</p>
+
+        <form>
+          <input type="text" placeholder="Your Name" />
+          <br /><br />
+          <input type="email" placeholder="Your Email" />
+          <br /><br />
+          <textarea placeholder="Your Message"></textarea>
+          <br /><br />
+          <button className="btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  );
+}
+
+export default Contact;
+
+FAQ Page
+function FAQ() {
+  return (
+    <div className="page-section">
+      <div className="section-card">
+        <h2>Frequently Asked Questions</h2>
+
+        <h4>Is BloomCycle free?</h4>
+        <p>Yes, BloomCycle offers free and premium plans.</p>
+
+        <h4>Is my data safe?</h4>
+        <p>Your data is secure and private.</p>
+
+        <h4>Can I predict my next cycle?</h4>
+        <p>Yes, predictions are available based on your data.</p>
+      </div>
+    </div>
+  );
+}
+
+export default FAQ;
+
+Profile Page
+function Profile() {
+  return (
+    <div className="page-section">
+      <div className="section-card">
+        <h2>My Profile</h2>
+
+        <p><strong>Name:</strong> User Name</p>
+        <p><strong>Email:</strong> user@email.com</p>
+        <p><strong>Account Type:</strong> Free</p>
+
+        <button className="btn-outline">Edit Profile</button>
+      </div>
+    </div>
+  );
+}
+
+export default Profile;
+Settings Page
+function Settings() {
+  return (
+    <div className="page-section">
+      <div className="section-card">
+        <h2>Settings</h2>
+
+        <label>
+          <input type="checkbox" /> Email Notifications
+        </label>
+        <br /><br />
+
+        <label>
+          <input type="checkbox" /> Reminder Alerts
+        </label>
+        <br /><br />
+
+        <button className="btn-primary">Save Settings</button>
+      </div>
+    </div>
+  );
+}
+
+export default Settings;
+Feedback Page
+function Feedback() {
+  return (
+    <div className="page-section">
+      <div className="section-card">
+        <h2>Feedback</h2>
+        <p>Your feedback helps us improve.</p>
+
+        <textarea placeholder="Write your feedback here..."></textarea>
+        <br /><br />
+        <button className="btn-primary">Submit Feedback</button>
+      </div>
+    </div>
+  );
+}
+
+export default Feedback;
+Add Routes in App.js
+
+import Help from "./pages/Help";
+import Contact from "./pages/Contact";
+import FAQ from "./pages/FAQ";
+import Profile from "./pages/Profile";
+import Settings from "./pages/Settings";
+import Feedback from "./pages/Feedback";
+
+<Route path="/help" element={<Help />} />
+<Route path="/contact" element={<Contact />} />
+<Route path="/faq" element={<FAQ />} />
+<Route path="/profile" element={<Profile />} />
+<Route path="/settings" element={<Settings />} />
+<Route path="/feedback" element={<Feedback />} />
